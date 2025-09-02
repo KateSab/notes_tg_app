@@ -1,0 +1,14 @@
+# Бекенд
+backend/venv/
+backend/.env
+backend/__pycache__/
+backend/*.pyc
+
+# Фронтенд  
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# Общее
+.DS_Store
+*.log

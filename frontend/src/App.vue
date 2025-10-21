@@ -1,47 +1,38 @@
-<script setup lang="ts">
-import HelloWorld from './components/HelloWorld.vue'
-import TheWelcome from './components/TheWelcome.vue'
-</script>
-
 <template>
-  <header>
-    <img alt="Vue logo" class="logo" src="./assets/logo.svg" width="125" height="125" />
+  <div id="app">
+    <header class="app-header">
+      <h1>🛍️ Mini Store</h1>
+      <p>Каталог товаров</p>
+    </header>
 
-    <div class="wrapper">
-      <HelloWorld msg="You did it!" />
-    </div>
-  </header>
-
-  <main>
-    <TheWelcome />
-  </main>
+    <main class="app-main">
+      <ProductsList />
+    </main>
+  </div>
 </template>
 
+<script setup lang="ts">
+import ProductsList from './components/ProductsList.vue';
+</script>
+
 <style scoped>
-header {
-  line-height: 1.5;
+#app {
+  min-height: 100vh;
+  background: #f8f9fb;
+  color: #2d3748;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
 }
 
-.logo {
-  display: block;
-  margin: 0 auto 2rem;
+.app-header {
+  padding: 1rem 2rem;
+  text-align: center;
+  background: white;
+  border-bottom: 1px solid #e2e8f0;
 }
 
-@media (min-width: 1024px) {
-  header {
-    display: flex;
-    place-items: center;
-    padding-right: calc(var(--section-gap) / 2);
-  }
-
-  .logo {
-    margin: 0 2rem 0 0;
-  }
-
-  header .wrapper {
-    display: flex;
-    place-items: flex-start;
-    flex-wrap: wrap;
-  }
+.app-main {
+  padding: 1rem;
+  max-width: 600px;
+  margin: 0 auto;
 }
 </style>
